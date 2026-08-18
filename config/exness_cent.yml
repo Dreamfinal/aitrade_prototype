@@ -1,0 +1,28 @@
+# Sanitized example profile. No account identifier or credential belongs here.
+account:
+  currency_unit: cent
+  balance_initial_cent: 10000  # example only: $100.00; replace locally for paper sizing
+
+symbol:
+  name: XAUUSDc
+  digits: 3
+  contract_size_oz_per_lot: 1
+  volume_min: 0.01
+  volume_max: 200
+  volume_step: 0.01
+
+costs:
+  spread_typical_points: 240
+  spread_typical_usd_per_oz: 0.24
+  swap_long: -481.6
+  swap_short: 0
+  swap_3day: Wednesday
+  commission: 0
+
+server:
+  utc_offset_hours: 0
+  quote_session: "Confirm with your own broker before running an experiment"
+
+leverage:
+  account_leverage: "1:100"  # example profile; verify locally
+

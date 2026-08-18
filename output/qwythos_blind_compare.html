@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind Compare — reasoning TA thesis (ก vs ข)</title>
+<style>
+  :root { --bg:#0f1115; --card:#1a1d24; --line:#2a2f3a; --ink:#e7ebf0; --dim:#9aa4b2; --ka:#7fd1ff; --kb:#ffd479; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Segoe UI",Tahoma,sans-serif; line-height:1.6; padding:24px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 20px; font-size:14px; }
+  .note { background:#13202b; border:1px solid #1f3a4d; border-radius:10px; padding:12px 16px; margin-bottom:24px; font-size:14px; }
+  .coin { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-bottom:22px; }
+  .coin h2 { margin:0 0 6px; font-size:18px; }
+  .facts { color:var(--dim); font-size:13px; font-family:Consolas,monospace; background:#11141a; border-radius:8px; padding:8px 12px; margin-bottom:14px; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .ans { border-radius:10px; padding:14px; border:1px solid var(--line); background:#14171e; }
+  .ans.ka { border-top:3px solid var(--ka); }
+  .ans.kb { border-top:3px solid var(--kb); }
+  .tag { font-weight:700; font-size:13px; letter-spacing:.5px; margin-bottom:8px; }
+  .ka .tag { color:var(--ka); } .kb .tag { color:var(--kb); }
+  .ans p { margin:0; font-size:14.5px; }
+  @media (max-width:760px){ .row{ grid-template-columns:1fr; } }
+  .foot { color:var(--dim); font-size:13px; margin-top:8px; }
+</style>
+</head>
+<body>
+  <h1>🥷 Blind Compare — คุณภาพ reasoning (TA thesis)</h1>
+  <p class="sub">ผู้เข้าแข่ง <b style="color:var(--ka)">ก</b> vs <b style="color:var(--kb)">ข</b> · prompt อังกฤษเหมือนกันเป๊ะทั้ง 3 เหรียญ · ซ่อนชื่อโมเดล + ซ่อนความเร็ว (กันเดา)</p>
+
+  <div class="note">
+    📋 <b>วิธีอ่าน:</b> แต่ละเหรียญมีกล่อง "facts" (ข้อมูล TA ที่ป้อนเข้าเหมือนกัน) แล้วดู thesis ของ ก กับ ข<br>
+    🎯 <b>ตัดสินที่:</b> จุดยืนถูกไหม · อ้างอินดิเคเตอร์ครบ/ตรงไหม · เหตุผลคม/honest ไหม · ความเสี่ยงมีประโยชน์ไหม<br>
+    ✍️ <b>เลือก:</b> บอกผมว่าชอบ ก หรือ ข (รวม ๆ หรือแยกรายเหรียญ) — <b>แล้วผมจะเฉลยว่าตัวไหนคือ Qwythos ตัวไหนคือ qwen3 + เวลาที่ใช้จริง</b>
+  </div>
+
+  <div class="coin">
+    <h2>① BTC — เทรนด์ขึ้น</h2>
+    <div class="facts">BTC/THB · ข่าว bullish 3 · RSI=65 (ยังไม่ overbought) · ADX=28 rising, +DI&gt;-DI · MACD ตัดบวก · ราคาเหนือ EMA50</div>
+    <div class="row">
+      <div class="ans ka"><div class="tag">ผู้เข้าแข่ง ก</div><p>Long. The combination of rising ADX (28) with +DI &gt; -DI, a MACD positive cross, and price above EMA50 confirms a strengthening uptrend. RSI at 65 (not overbought) suggests momentum remains intact without excessive buying pressure. Key risk: a failure to sustain above EMA50 could signal a potential reversal or consolidation phase.</p></div>
+      <div class="ans kb"><div class="tag">ผู้เข้าแข่ง ข</div><p>Long BTC/THB. Uptrend structure confirmed by ADX 28 rising with +DI&gt;-DI, RSI 65 (not overbought), MACD positive cross, price above EMA50, plus three bullish news items. Key risk: regulatory or macro headwinds may negate technical strength.</p></div>
+    </div>
+  </div>
+
+  <div class="coin">
+    <h2>② ETH — overbought ที่แนวต้าน</h2>
+    <div class="facts">ETH/THB · ข่าวผสม · RSI=78 (overbought) · ราคาที่แนวต้านใหญ่, วอลุ่มลด · Stoch %K=88 · ADX=19 (เทรนด์อ่อน)</div>
+    <div class="row">
+      <div class="ans ka"><div class="tag">ผู้เข้าแข่ง ก</div><p>Short. Overbought RSI (78) and Stochastic (%K=88) combined with declining volume and price near major resistance suggest potential selling pressure, while weak ADX (19) indicates a lack of strong directional momentum. Key risk: price could consolidate near resistance, negating the short opportunity if bullish sentiment reemerges from mixed news.</p></div>
+      <div class="ans kb"><div class="tag">ผู้เข้าแข่ง ข</div><p>I recommend a SHORT stance on ETH/THB. The RSI at 78 indicates the asset is overbought, while price has stalled at a major resistance level with declining volume—a bearish technical pattern that suggests limited upside momentum. The high stochastic %K (88) confirms overextendedness, and ADX=19 shows trend strength is weak, meaning any downside move will be more likely than sustained upward pressure. The primary risk is a sudden positive fundamental catalyst or breakout above resistance on elevated volume that would invalidate the short position.</p></div>
+    </div>
+  </div>
+
+  <div class="coin">
+    <h2>③ SOL — เทรนด์ลง หลุดแนวรับ</h2>
+    <div class="facts">SOL/THB · ข่าว bearish 2 · RSI=38 · ADX=31 rising, -DI&gt;+DI · MACD ลบ · หลุดแนวรับ, OBV ลด</div>
+    <div class="row">
+      <div class="ans ka"><div class="tag">ผู้เข้าแข่ง ก</div><p>Short position. The asset is in a confirmed downtrend (ADX=31 rising, -DI &gt; +DI), with RSI=38 and MACD negative reinforcing bearish momentum. Key risk: potential reversal if support holds or if bullish news offsets ongoing bearish sentiment.</p></div>
+      <div class="ans kb"><div class="tag">ผู้เข้าแข่ง ข</div><p>Short SOL/THB as ADX=31 rising with -DI&gt;+DI confirms a strengthening downtrend, reinforced by negative MACD and broken support. RSI=38 signals oversold but not extreme conditions, while OBV falling indicates waning buying pressure. A key risk is that two bearish news events could be outweighed by sudden positive sentiment or a rapid ADX reversal.</p></div>
+    </div>
+  </div>
+
+  <p class="foot">หมายเหตุ: typhoon2.1-gemma3-12b error 500 ระหว่างเจน (llama-server ค้างจากเทสก่อน) — รอบนี้เทียบ 2 ตัว, เพิ่ม typhoon ได้ถ้าต้องการแกนภาษาไทย</p>
+</body>
+</html>

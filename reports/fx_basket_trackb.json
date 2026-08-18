@@ -1,0 +1,338 @@
+{
+  "rows": [
+    {
+      "symbol": "XAUUSDc",
+      "n_trades": 354,
+      "expectancy_R": 0.12701045502776317,
+      "total_R": 44.96170107982816,
+      "maxdd_R": 9.35641840822386,
+      "maxdd_pct": 6.577250159000532,
+      "win_rate": 0.5790960451977402,
+      "profit_factor": 1.3570893161410322,
+      "spread_usd": 0.24,
+      "slippage_usd": 0.05,
+      "sharpe": 0.14216296258953565,
+      "dsr": 0.31374566067079446,
+      "n_trials": 21,
+      "bars_span": [
+        "2024-03-26 00:00:00",
+        "2026-07-16 00:15:00"
+      ],
+      "verdict": "profitable"
+    },
+    {
+      "symbol": "USDJPYc",
+      "n_trades": 439,
+      "expectancy_R": 0.03492017732165972,
+      "total_R": 15.329957844208618,
+      "maxdd_R": 14.699530495970679,
+      "maxdd_pct": 12.959256432171323,
+      "win_rate": 0.5398633257403189,
+      "profit_factor": 1.1004603210069779,
+      "spread_usd": 0.0099999999999909,
+      "slippage_usd": 0.0020833333333314377,
+      "sharpe": 0.0423176848245038,
+      "dsr": 0.004749082100593438,
+      "n_trials": 22,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "profitable"
+    },
+    {
+      "symbol": "EURJPYc",
+      "n_trades": 439,
+      "expectancy_R": -0.00928667403841057,
+      "total_R": -4.07684990286224,
+      "maxdd_R": 26.07068170431547,
+      "maxdd_pct": 24.415800174797862,
+      "win_rate": 0.5125284738041003,
+      "profit_factor": 0.9758162406917319,
+      "spread_usd": 0.0159999999999911,
+      "slippage_usd": 0.0033333333333314796,
+      "sharpe": -0.011025094033228227,
+      "dsr": 0.00011144173528909729,
+      "n_trials": 23,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "EURUSDc",
+      "n_trades": 338,
+      "expectancy_R": -0.04582285400373987,
+      "total_R": -15.488124653264077,
+      "maxdd_R": 31.757431993501037,
+      "maxdd_pct": 30.459220291614475,
+      "win_rate": 0.47928994082840237,
+      "profit_factor": 0.9019726786385622,
+      "spread_usd": 8.000000000008001e-05,
+      "slippage_usd": 1.6666666666683337e-05,
+      "sharpe": -0.04902246620058835,
+      "dsr": 3.883027157353114e-05,
+      "n_trials": 24,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "EURAUDc",
+      "n_trades": 453,
+      "expectancy_R": -0.09096953771042476,
+      "total_R": -41.20920058282242,
+      "maxdd_R": 43.54620393799658,
+      "maxdd_pct": 43.54620393799658,
+      "win_rate": 0.45916114790286977,
+      "profit_factor": 0.7808306172246273,
+      "spread_usd": 0.00017,
+      "slippage_usd": 3.541666666666667e-05,
+      "sharpe": -0.11113229255510462,
+      "dsr": 8.846630650261034e-10,
+      "n_trials": 25,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "GBPUSDc",
+      "n_trades": 378,
+      "expectancy_R": -0.013428677656055363,
+      "total_R": -5.076040153988927,
+      "maxdd_R": 20.658219320379345,
+      "maxdd_pct": 18.36395589960003,
+      "win_rate": 0.5158730158730159,
+      "profit_factor": 0.9710709438197176,
+      "spread_usd": 9.9999999999989e-05,
+      "slippage_usd": 2.0833333333331042e-05,
+      "sharpe": -0.013946408072387178,
+      "dsr": 0.0001460917478157686,
+      "n_trials": 26,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "AUDUSDc",
+      "n_trades": 471,
+      "expectancy_R": -0.05696860987080145,
+      "total_R": -26.83221524914748,
+      "maxdd_R": 36.36404390379414,
+      "maxdd_pct": 35.24104587344764,
+      "win_rate": 0.49469214437367304,
+      "profit_factor": 0.8614706185286305,
+      "spread_usd": 9.00000000000345e-05,
+      "slippage_usd": 1.8750000000007188e-05,
+      "sharpe": -0.06730212232371946,
+      "dsr": 8.544385571296331e-08,
+      "n_trials": 27,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "NZDJPYc",
+      "n_trades": 451,
+      "expectancy_R": -0.02287352678041817,
+      "total_R": -10.315960577968594,
+      "maxdd_R": 29.424921358037544,
+      "maxdd_pct": 28.5309158604172,
+      "win_rate": 0.5121951219512195,
+      "profit_factor": 0.9380074953269448,
+      "spread_usd": 0.0139999999999957,
+      "slippage_usd": 0.002916666666665771,
+      "sharpe": -0.028630028091290394,
+      "dsr": 8.923267839966442e-06,
+      "n_trials": 28,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "GBPNZDc",
+      "n_trades": 447,
+      "expectancy_R": -0.04208479883837201,
+      "total_R": -18.81190508075229,
+      "maxdd_R": 26.762351506610432,
+      "maxdd_pct": 26.10540799252824,
+      "win_rate": 0.48322147651006714,
+      "profit_factor": 0.8891536937693033,
+      "spread_usd": 0.0002399999999997,
+      "slippage_usd": 4.9999999999937505e-05,
+      "sharpe": -0.05236924577381758,
+      "dsr": 8.885351172049916e-07,
+      "n_trials": 29,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "CHFJPYc",
+      "n_trades": 435,
+      "expectancy_R": -0.013237115958021062,
+      "total_R": -5.758145441739162,
+      "maxdd_R": 28.87058714628421,
+      "maxdd_pct": 26.977440722096212,
+      "win_rate": 0.5103448275862069,
+      "profit_factor": 0.9660218648726729,
+      "spread_usd": 0.0209999999999865,
+      "slippage_usd": 0.004374999999997188,
+      "sharpe": -0.015802715580505736,
+      "dsr": 4.372750682068993e-05,
+      "n_trials": 30,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "EURNZDc",
+      "n_trades": 456,
+      "expectancy_R": -0.059177807987109615,
+      "total_R": -26.985080442121983,
+      "maxdd_R": 40.7726653603016,
+      "maxdd_pct": 39.813382948533146,
+      "win_rate": 0.48903508771929827,
+      "profit_factor": 0.8442241304641993,
+      "spread_usd": 0.0002200000000001,
+      "slippage_usd": 4.583333333335417e-05,
+      "sharpe": -0.07429639178452661,
+      "dsr": 6.112093847709943e-08,
+      "n_trials": 31,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "GBPAUDc",
+      "n_trades": 462,
+      "expectancy_R": -0.010383009750879926,
+      "total_R": -4.796950504906526,
+      "maxdd_R": 26.672979581637755,
+      "maxdd_pct": 22.64193461435206,
+      "win_rate": 0.487012987012987,
+      "profit_factor": 0.9719050854779264,
+      "spread_usd": 0.00021,
+      "slippage_usd": 4.3750000000000006e-05,
+      "sharpe": -0.012697560389112723,
+      "dsr": 3.510166695375183e-05,
+      "n_trials": 32,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    },
+    {
+      "symbol": "GBPJPYc",
+      "n_trades": 445,
+      "expectancy_R": -0.01499517356460164,
+      "total_R": -6.67285223624773,
+      "maxdd_R": 31.78543175230193,
+      "maxdd_pct": 28.033376305789027,
+      "win_rate": 0.501123595505618,
+      "profit_factor": 0.9631840671089654,
+      "spread_usd": 0.0269999999999868,
+      "slippage_usd": 0.00562499999999725,
+      "sharpe": -0.017108518067649306,
+      "dsr": 3.6478868676526055e-05,
+      "n_trials": 33,
+      "bars_span": [
+        "2024-03-26 14:30:00",
+        "2026-07-19 23:30:00"
+      ],
+      "verdict": "unprofitable"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": "JPY family (avg corr 0.69)",
+      "members": [
+        "USDJPYc",
+        "EURJPYc",
+        "NZDJPYc",
+        "CHFJPYc",
+        "GBPJPYc"
+      ],
+      "n_members_tested": 5,
+      "n_profitable": 1,
+      "cluster_total_R": -11.493850314609109,
+      "cluster_verdict": "mixed"
+    },
+    {
+      "cluster": "EURUSD/GBPUSD (corr 0.81)",
+      "members": [
+        "EURUSDc",
+        "GBPUSDc"
+      ],
+      "n_members_tested": 2,
+      "n_profitable": 0,
+      "cluster_total_R": -20.564164807253004,
+      "cluster_verdict": "unprofitable"
+    },
+    {
+      "cluster": "EURAUD/EURNZD (corr 0.82)",
+      "members": [
+        "EURAUDc",
+        "EURNZDc"
+      ],
+      "n_members_tested": 2,
+      "n_profitable": 0,
+      "cluster_total_R": -68.1942810249444,
+      "cluster_verdict": "unprofitable"
+    },
+    {
+      "cluster": "GBPNZD/GBPAUD (corr 0.80)",
+      "members": [
+        "GBPNZDc",
+        "GBPAUDc"
+      ],
+      "n_members_tested": 2,
+      "n_profitable": 0,
+      "cluster_total_R": -23.608855585658816,
+      "cluster_verdict": "unprofitable"
+    },
+    {
+      "cluster": "AUDUSDc (independent)",
+      "members": [
+        "AUDUSDc"
+      ],
+      "n_members_tested": 1,
+      "n_profitable": 0,
+      "cluster_total_R": -26.83221524914748,
+      "cluster_verdict": "unprofitable"
+    },
+    {
+      "cluster": "XAUUSDc (independent, corr ~0.05 to all)",
+      "members": [
+        "XAUUSDc"
+      ],
+      "n_members_tested": 1,
+      "n_profitable": 1,
+      "cluster_total_R": 44.96170107982816,
+      "cluster_verdict": "profitable"
+    }
+  ],
+  "effective_breadth": 3.9,
+  "params": {
+    "buffer": 0.0,
+    "max_attempts": 1
+  }
+}

@@ -1,0 +1,54 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8">
+<title>AITrade — Wave 5 Backtest (XAUUSD smart-money)</title>
+<style>
+body{font-family:'Segoe UI',Tahoma,sans-serif;max-width:880px;margin:24px auto;padding:0 16px;color:#222;line-height:1.5}
+h1{font-size:22px} h2{font-size:17px;margin-top:28px;border-bottom:2px solid #eee;padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+th,td{border:1px solid #ddd;padding:6px 8px;text-align:right} th:first-child,td:first-child{text-align:left}
+th{background:#f5f5f5} tr.hi{background:#fff8e1;font-weight:600}
+.ok{color:#2b8a3e;font-weight:700} .bad{color:#c92a2a;font-weight:700}
+.verdict{background:#fff4e6;border-left:5px solid #e8590c;padding:12px 16px;border-radius:6px;margin:16px 0}
+.muted{color:#999;font-size:12px} .card{border:1px solid #eee;border-radius:8px;padding:12px;margin:10px 0}
+small{color:#666}
+</style></head><body>
+<h1>🥇 AITrade — Wave 5: Backtest พิสูจน์ "หลักฐาน" (smart-money confluence)</h1>
+<small>XAUUSD daily · 2019-06-02 → 2026-06-29 · fixed-stake · ทดสอบ "ทิศ" ของสัญญาณ (ยังไม่รวมประโยชน์ vol-target sizing)</small>
+
+<div class="verdict">
+<b>คำตัดสิน (honest):</b> formula engine <b>ยังไม่ผ่านเกณฑ์ edge เดี่ยว ๆ ที่เชื่อถือได้</b> —
+ไม่มี config ไหนแตะ DSR ≥ 0.95 (สูงสุด COT-fade 0.92), confluence <b>ไม่ชนะ</b> rule เดี่ยวที่ดีสุด,
+และกำไรเกือบทั้งหมดมาจากฝั่ง <b>long</b> ในตลาดกระทิง (ฝั่ง short ขาดทุน) — ทั้งระบบยัง
+<b>แพ้ซื้อถือเฉย ๆ (+208%)</b>.<br>
+➡️ ใช้เป็น <b>"เบาะแสอ่อน" ให้ Rex อ่านประกอบ</b> ไม่ใช่สัญญาณกดตามอัตโนมัติ. COT positioning (fade commercial)
+= input ที่มีข้อมูลสุดในสามตัว.
+</div>
+
+<h2>เทียบผล: confluence vs เดี่ยว</h2>
+<table>
+<tr><th>signal</th><th>ไม้</th><th>win%</th><th>return</th><th>maxDD</th><th>p95 DD<br><small>(MC)</small></th>
+<th>Sharpe<br><small>/ไม้</small></th><th>DSR<br><small>≥.95</small></th><th>long / short</th></tr>
+<tr><td>COMBINED (3 rules)</td><td>110</td><td>43.6%</td><td>+68.2%</td><td>23.75%</td><td>33.3%</td><td>0.147</td><td class="bad">0.770</td><td>+96% / -28%</td></tr><tr class="hi"><td>COT only (fade)</td><td>102</td><td>46.1%</td><td>+91.0%</td><td>17.84%</td><td>25.7%</td><td>0.216</td><td class="bad">0.924</td><td>+103% / -12%</td></tr><tr><td>Wyckoff only</td><td>61</td><td>34.4%</td><td>+15.7%</td><td>16.54%</td><td>38.8%</td><td>0.056</td><td class="bad">0.431</td><td>+25% / -9%</td></tr><tr><td>Volume-Profile only</td><td>116</td><td>37.9%</td><td>+22.6%</td><td>19.87%</td><td>47.9%</td><td>0.047</td><td class="bad">0.367</td><td>+69% / -46%</td></tr><tr><td>Wyckoff + VP (no COT)</td><td>102</td><td>42.2%</td><td>+71.9%</td><td>14.76%</td><td>30.4%</td><td>0.165</td><td class="bad">0.820</td><td>+84% / -12%</td></tr>
+</table>
+<small>p95 DD = drawdown ที่ควรเตรียมรับ (Monte Carlo 2000 รอบ) · DSR = Deflated Sharpe (หัก n_trials=5) · long/short = ผลตอบแทนแยกฝั่ง</small>
+
+<h2>Walk-forward (จูน forecast weights บน OOS เท่านั้น)</h2>
+<div class="card">
+IS Sharpe <b>0.220</b> · OOS Sharpe <b>0.149</b> ·
+wf-efficiency <b>0.68</b> → overfit: <b class="ok">False</b><br>
+<small>ทุก split เลือก weight <b>COT=2</b> (เครื่องอยากได้ COT มากกว่าอีกสองตัว = ยืนยัน COT คือ edge หลัก, wyckoff/vp อ่อน).
+eff &gt; 0.5 = ไม่ overfit แต่ OOS Sharpe ยังต่ำ → สัญญาณจริงแต่อ่อน.</small>
+</div>
+
+<h2>Equity curve (fixed-stake, ฿1,000/ไม้)</h2>
+<div class="card"><b>COMBINED (3 rules)</b><br><svg viewBox="0 0 520 120" width="100%" height="120" preserveAspectRatio="none"><polyline fill="none" stroke="#1971c2" stroke-width="2" points="0.0,120.0 4.8,118.2 9.5,119.4 14.3,116.2 19.1,111.1 23.9,103.3 28.6,107.0 33.4,110.8 38.2,105.3 42.9,101.9 47.7,104.1 52.5,98.4 57.2,100.8 62.0,92.6 66.8,97.2 71.6,102.3 76.3,109.2 81.1,92.3 85.9,81.2 90.6,75.6 95.4,68.5 100.2,72.7 105.0,78.6 109.7,82.4 114.5,85.8 119.3,78.8 124.0,82.4 128.8,86.5 133.6,90.4 138.3,93.9 143.1,97.8 147.9,91.9 152.7,94.8 157.4,98.6 162.2,101.3 167.0,103.8 171.7,107.3 176.5,110.3 181.3,113.3 186.1,107.4 190.8,110.2 195.6,103.8 200.4,98.0 205.1,102.1 209.9,107.2 214.7,99.3 219.4,102.8 224.2,105.8 229.0,99.5 233.8,102.4 238.5,95.9 243.3,99.4 248.1,102.8 252.8,94.8 257.6,98.6 262.4,102.4 267.2,94.2 271.9,97.0 276.7,99.7 281.5,93.3 286.2,96.6 291.0,90.2 295.8,94.2 300.6,98.2 305.3,101.7 310.1,104.4 314.9,106.7 319.6,101.6 324.4,103.8 329.2,106.5 333.9,109.4 338.7,104.3 343.5,108.1 348.3,102.9 353.0,96.8 357.8,90.2 362.6,94.7 367.3,85.8 372.1,89.1 376.9,82.0 381.7,74.9 386.4,69.2 391.2,71.8 396.0,74.6 400.7,78.0 405.5,81.7 410.3,85.1 415.0,77.7 419.8,72.9 424.6,67.0 429.4,60.5 434.1,63.5 438.9,55.2 443.7,45.4 448.4,51.4 453.2,57.2 458.0,46.7 462.8,40.6 467.5,34.2 472.3,26.5 477.1,30.9 481.8,35.8 486.6,22.3 491.4,26.1 496.1,17.3 500.9,9.1 505.7,0.0 510.5,7.1 515.2,17.8 520.0,28.3"/></svg></div>
+<div class="card"><b>COT only (fade) — ดีสุด แต่ฝั่ง short ฉุด</b><br><svg viewBox="0 0 520 120" width="100%" height="120" preserveAspectRatio="none"><polyline fill="none" stroke="#2b8a3e" stroke-width="2" points="0.0,120.0 5.1,118.4 10.3,119.5 15.4,116.7 20.6,112.4 25.7,105.8 30.9,108.9 36.0,112.1 41.2,107.4 46.3,104.5 51.5,106.4 56.6,101.5 61.8,103.5 66.9,96.5 72.1,100.5 77.2,104.8 82.4,92.9 87.5,83.2 92.7,78.6 97.8,72.6 103.0,76.2 108.1,81.2 113.3,74.5 118.4,77.2 123.6,80.7 128.7,84.1 133.9,87.1 139.0,90.5 144.2,83.3 149.3,85.9 154.5,89.4 159.6,82.8 164.8,85.0 169.9,87.4 175.0,82.1 180.2,84.7 185.3,79.1 190.5,74.3 195.6,77.8 200.8,82.2 205.9,75.4 211.1,78.3 216.2,80.9 221.4,75.6 226.5,78.0 231.7,72.5 236.8,75.5 242.0,78.4 247.1,71.5 252.3,74.8 257.4,78.1 262.6,81.5 267.7,84.0 272.9,86.4 278.0,81.1 283.2,83.9 288.3,86.5 293.5,89.6 298.6,92.7 303.8,95.0 308.9,97.0 314.1,98.9 319.2,95.4 324.4,91.9 329.5,93.9 334.7,96.3 339.8,98.8 345.0,101.1 350.1,94.2 355.2,96.5 360.4,91.9 365.5,86.4 370.7,90.0 375.8,82.7 381.0,85.5 386.1,79.8 391.3,73.7 396.4,68.9 401.6,71.1 406.7,73.5 411.9,76.4 417.0,70.2 422.2,65.9 427.3,60.8 432.5,55.3 437.6,57.8 442.8,50.8 447.9,42.4 453.1,47.6 458.2,38.7 463.4,33.6 468.5,28.5 473.7,22.7 478.8,26.4 484.0,30.6 489.1,19.0 494.3,22.3 499.4,14.8 504.6,7.8 509.7,0.0 514.9,6.0 520.0,15.2"/></svg></div>
+
+<h2>ข้อควรระวัง (อ่านก่อนเชื่อ)</h2>
+<ul>
+<li>backtest นี้ <b>fixed-stake + ทิศอย่างเดียว</b> — ยังไม่ได้ validate ประโยชน์ vol-target sizing (คนละคำถาม)</li>
+<li><b>direction-flip ของ COT เป็น degree-of-freedom ที่ search</b> → ถ้านับเข้า n_trials จริง DSR จะยิ่งต่ำกว่านี้ (มองในแง่ดีเกินจริงเล็กน้อย)</li>
+<li>ช่วงทดสอบเป็น <b>ตลาดกระทิงทองล้วน</b> (+208%) → edge ฝั่ง long อาจเป็น beta ไม่ใช่ทักษะ; ฝั่ง short (ที่ทดสอบทักษะจริง) ขาดทุน</li>
+<li>COT รายสัปดาห์ + delay 3 วัน (จำลอง no-lookahead แล้ว) → เหมาะ swing เท่านั้น</li>
+</ul>
+<small>สร้างโดย AITrade · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน</small>
+</body></html>

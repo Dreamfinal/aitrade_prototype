@@ -1,0 +1,332 @@
+{
+  "generated_by": "backtest/fable/stage3_trials.py (Dex, task-10 Stage 3, D-38/D-39)",
+  "data": {
+    "file": "backtest/data/xauusd_m15.csv",
+    "rows": 85000,
+    "span": [
+      "2022-11-22 01:30:00",
+      "2026-07-16 00:15:00"
+    ]
+  },
+  "n_range_wide_days": 155,
+  "T1_atr_tp": {
+    "atr_period": 14,
+    "grid": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "scan": [
+      {
+        "params": {
+          "k_atr": 1.0,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 759,
+        "total_R": 48.780511829826104,
+        "sharpe": 0.052504413928697535,
+        "dsr": 0.00041173263092419976,
+        "expectancy_R": 0.06426944905115428,
+        "range_wide_n_trades": 126,
+        "range_wide_total_R": 17.6985739873113,
+        "range_wide_expectancy_R": 0.14046487291516904
+      },
+      {
+        "params": {
+          "k_atr": 1.5,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 759,
+        "total_R": 44.591493751462814,
+        "sharpe": 0.04704036382146998,
+        "dsr": 0.00022629069453339312,
+        "expectancy_R": 0.05875032114817235,
+        "range_wide_n_trades": 126,
+        "range_wide_total_R": 18.155303978273608,
+        "range_wide_expectancy_R": 0.1440897141132826
+      },
+      {
+        "params": {
+          "k_atr": 2.0,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 759,
+        "total_R": 48.258197285047686,
+        "sharpe": 0.050442085620181154,
+        "dsr": 0.0003106552812579544,
+        "expectancy_R": 0.06358128759558325,
+        "range_wide_n_trades": 126,
+        "range_wide_total_R": 21.00617086588192,
+        "range_wide_expectancy_R": 0.16671564179271364
+      }
+    ],
+    "best_params": {
+      "k_atr": 1.0,
+      "buffer": 0.0,
+      "max_attempts": 1
+    },
+    "best": {
+      "rep": {
+        "strategy": "T1_D_atr{'k_atr': 1.0, 'buffer': 0.0, 'max_attempts': 1}",
+        "params": {
+          "k_atr": 1.0,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "mode": "disciplined",
+        "costs_final": true,
+        "sharpe": 0.052504413928697535,
+        "metrics": {
+          "n_trades": 759,
+          "win_rate": 0.45849802371541504,
+          "avg_win_R": 1.1198062973650402,
+          "avg_loss_R": -0.8294697801781228,
+          "expectancy_R": 0.06426944905115428,
+          "profit_factor": 1.1430882469152965,
+          "maxdd_R": 33.085442796186165,
+          "maxdd_pct": 30.634472072765266,
+          "longest_losing_streak": 12
+        },
+        "dsr": {
+          "dsr": 0.00041173263092419976,
+          "sharpe": 0.052504413928697535,
+          "sr_star": 0.17002875329647088,
+          "skew": 1.2717392404981493,
+          "kurt": 4.7491223430587715,
+          "n_trades": 759,
+          "n_trials": 39,
+          "passes": false
+        },
+        "mc": {
+          "p95_dd": 28.493455966091492,
+          "p50_dd": 17.45918705141507,
+          "mean_dd": 18.47325723189839,
+          "max_dd": 42.594357739286956,
+          "n_sims": 1000,
+          "n_trades": 759
+        }
+      },
+      "total_R": 48.780511829826104,
+      "range_wide_metrics": {
+        "n_trades": 126,
+        "win_rate": 0.5952380952380952,
+        "avg_win_R": 0.6280675556105492,
+        "avg_loss_R": -0.5765978957545078,
+        "expectancy_R": 0.14046487291516904,
+        "profit_factor": 1.6018593981204046,
+        "maxdd_R": 3.5569184985270788,
+        "maxdd_pct": 3.134675527141135,
+        "longest_losing_streak": 4
+      },
+      "range_wide_total_R": 17.6985739873113
+    },
+    "walk_forward": {
+      "is_sharpe": 0.001851608954578347,
+      "oos_sharpe": 0.09678244991740816,
+      "wf_efficiency": 52.26937884378924,
+      "overfit": false,
+      "n_splits": 3,
+      "splits": [
+        {
+          "params": {
+            "k_atr": 1.0
+          },
+          "is_sharpe": -0.05294560028646333,
+          "oos_sharpe": 0.10001533380333469
+        },
+        {
+          "params": {
+            "k_atr": 1.0
+          },
+          "is_sharpe": 0.0239465629298233,
+          "oos_sharpe": 0.064174097243752
+        },
+        {
+          "params": {
+            "k_atr": 1.0
+          },
+          "is_sharpe": 0.03455386422037507,
+          "oos_sharpe": 0.1261579187051378
+        }
+      ]
+    },
+    "gate": {
+      "profit_positive_on_range_wide_days": true,
+      "dsr": 0.00041173263092419976,
+      "dsr_passes_0.95_gate": false,
+      "n_trials_deflated_by": 39,
+      "day_trade": true,
+      "maxdd_pct_range_wide_days": 3.134675527141135,
+      "wf_efficiency": 52.26937884378924,
+      "wf_is_sharpe_near_zero": true,
+      "not_overfit_oos": false,
+      "reads_as": "FAIL",
+      "note": "DD has no pre-registered hard threshold in task-10.md -- reported as a number (compare D's own 22.9%/D-22) for Rex's read, not auto-graded pass/fail here. wf_efficiency here is unstable when is_sharpe~0 (ratio blows up) -- flagged, not trusted raw."
+    }
+  },
+  "T2_adaptive_cap": {
+    "window": 60,
+    "grid": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "scan": [
+      {
+        "params": {
+          "exclude_pct": 0.1,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 607,
+        "total_R": 55.95035336666068,
+        "sharpe": 0.10141646906238756,
+        "dsr": 0.046976653264296064,
+        "expectancy_R": 0.09217521147720045,
+        "range_wide_n_trades": 63,
+        "range_wide_total_R": 9.987028731390795,
+        "range_wide_expectancy_R": 0.15852426557763166
+      },
+      {
+        "params": {
+          "exclude_pct": 0.2,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 545,
+        "total_R": 42.838738469500186,
+        "sharpe": 0.08488343917586888,
+        "dsr": 0.024194670087907377,
+        "expectancy_R": 0.07860318985229392,
+        "range_wide_n_trades": 50,
+        "range_wide_total_R": 5.872639808998295,
+        "range_wide_expectancy_R": 0.1174527961799659
+      },
+      {
+        "params": {
+          "exclude_pct": 0.3,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "n_trades": 474,
+        "total_R": 38.264828375554515,
+        "sharpe": 0.08628201825552222,
+        "dsr": 0.03516889856058053,
+        "expectancy_R": 0.08072748602437661,
+        "range_wide_n_trades": 38,
+        "range_wide_total_R": 5.815829721439732,
+        "range_wide_expectancy_R": 0.15304815056420348
+      }
+    ],
+    "best_params": {
+      "exclude_pct": 0.1,
+      "buffer": 0.0,
+      "max_attempts": 1
+    },
+    "best": {
+      "rep": {
+        "strategy": "T2_D_adaptive_cap{'exclude_pct': 0.1, 'buffer': 0.0, 'max_attempts': 1}",
+        "params": {
+          "exclude_pct": 0.1,
+          "buffer": 0.0,
+          "max_attempts": 1
+        },
+        "mode": "disciplined",
+        "costs_final": true,
+        "sharpe": 0.10141646906238756,
+        "metrics": {
+          "n_trades": 607,
+          "win_rate": 0.5617792421746294,
+          "avg_win_R": 0.8388877023364841,
+          "avg_loss_R": -0.8650765155266177,
+          "expectancy_R": 0.09217521147720045,
+          "profit_factor": 1.2431457455329369,
+          "maxdd_R": 23.513573597345097,
+          "maxdd_pct": 22.249071638487287,
+          "longest_losing_streak": 9
+        },
+        "dsr": {
+          "dsr": 0.046976653264296064,
+          "sharpe": 0.10141646906238756,
+          "sr_star": 0.17002875329647088,
+          "skew": -0.15635543021621304,
+          "kurt": 1.4228524495442139,
+          "n_trades": 607,
+          "n_trials": 39,
+          "passes": false
+        },
+        "mc": {
+          "p95_dd": 16.786654827016957,
+          "p50_dd": 9.775818101391963,
+          "mean_dd": 10.449211388065173,
+          "max_dd": 23.858143927602256,
+          "n_sims": 1000,
+          "n_trades": 607
+        }
+      },
+      "total_R": 55.95035336666068,
+      "range_wide_metrics": {
+        "n_trades": 63,
+        "win_rate": 0.6190476190476191,
+        "avg_win_R": 0.6072368260656357,
+        "avg_loss_R": -0.5706336452153749,
+        "expectancy_R": 0.15852426557763166,
+        "profit_factor": 1.7292352994436984,
+        "maxdd_R": 3.0239569229552554,
+        "maxdd_pct": 2.8637191461407268,
+        "longest_losing_streak": 4
+      },
+      "range_wide_total_R": 9.987028731390795
+    },
+    "walk_forward": {
+      "is_sharpe": 0.03136739905226496,
+      "oos_sharpe": 0.16434670100494447,
+      "wf_efficiency": 5.23941117116873,
+      "overfit": false,
+      "n_splits": 3,
+      "splits": [
+        {
+          "params": {
+            "exclude_pct": 0.1
+          },
+          "is_sharpe": -0.09062564020353603,
+          "oos_sharpe": 0.2418686812464807
+        },
+        {
+          "params": {
+            "exclude_pct": 0.1
+          },
+          "is_sharpe": 0.08863100757000796,
+          "oos_sharpe": 0.13000452491993633
+        },
+        {
+          "params": {
+            "exclude_pct": 0.1
+          },
+          "is_sharpe": 0.09609682979032295,
+          "oos_sharpe": 0.12116689684841635
+        }
+      ]
+    },
+    "gate": {
+      "profit_positive_on_range_wide_days": true,
+      "dsr": 0.046976653264296064,
+      "dsr_passes_0.95_gate": false,
+      "n_trials_deflated_by": 39,
+      "day_trade": true,
+      "maxdd_pct_range_wide_days": 2.8637191461407268,
+      "wf_efficiency": 5.23941117116873,
+      "wf_is_sharpe_near_zero": false,
+      "not_overfit_oos": true,
+      "reads_as": "FAIL",
+      "note": "DD has no pre-registered hard threshold in task-10.md -- reported as a number (compare D's own 22.9%/D-22) for Rex's read, not auto-graded pass/fail here. wf_efficiency here is unstable when is_sharpe~0 (ratio blows up) -- flagged, not trusted raw."
+    }
+  },
+  "gate_summary": {
+    "T1": "FAIL",
+    "T2": "FAIL"
+  }
+}

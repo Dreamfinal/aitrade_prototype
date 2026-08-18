@@ -1,0 +1,18 @@
+# AITrade Phase 1 — free-first stack
+fastapi>=0.110
+uvicorn>=0.27
+pyyaml>=6
+requests>=2.31
+ccxt>=4.5            # fallback price source only (Binance); Bitkub via REST direct
+MetaTrader5          # MT5 pivot: forex/metals/indices feed (Windows-only; installed in global py3.11)
+# data spine (owner-gated install — see Rey checkpoint):
+pandas>=2.0          # data_provider DataFrame + indicators
+numpy>=1.26          # indicator math
+pandas-ta-classic    # indicators_ta oracle engine + cross-check (imported since P1)
+mplfinance          # chart PNG render สำหรับ body.senses (ตา) — vision-Claude อ่านรูป
+# stocks lane (US equities — 2026-07-11): ฟรีล้วน ไม่มี API key
+yfinance>=0.2        # ราคา + EPS ย้อนหลัง 49 ไตรมาส (แทน FMP/FINVIZ ที่เสียเงิน)
+lxml                 # pandas.read_html — ดึงรายชื่อ S&P500 จาก Wikipedia
+# dev
+pytest>=8
+httpx>=0.27          # fastapi TestClient

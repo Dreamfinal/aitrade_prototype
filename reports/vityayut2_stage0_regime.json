@@ -1,0 +1,86 @@
+{
+  "generated_by": "backtest/fable/regime_scan.py (Rex, task-10 stage 0, D-38)",
+  "data": {
+    "file": "backtest/data/xauusd_m15.csv",
+    "sha256_prefix": "24f932a74f3bcbc1",
+    "rows": 85000,
+    "span": [
+      "2022-11-22 01:30:00",
+      "2026-07-16 00:15:00"
+    ]
+  },
+  "session_windows": {
+    "box_00_06Z": {
+      "n_days": 941,
+      "range_median": 13.48,
+      "range_p25": 7.93,
+      "range_p75": 29.79,
+      "spread_pct_of_range": 1.78,
+      "efficiency_ratio_median": 0.21
+    },
+    "eu_06_13Z": {
+      "n_days": 940,
+      "range_median": 17.69,
+      "range_p25": 11.47,
+      "range_p75": 29.37,
+      "spread_pct_of_range": 1.36,
+      "efficiency_ratio_median": 0.157
+    },
+    "ny_13_20Z": {
+      "n_days": 940,
+      "range_median": 24.08,
+      "range_p25": 15.64,
+      "range_p75": 39.22,
+      "spread_pct_of_range": 1.0,
+      "efficiency_ratio_median": 0.181
+    }
+  },
+  "d_filter_by_year": {
+    "2022": {
+      "n_days": 28,
+      "pct_pass": 96.4,
+      "pct_range_wide": 3.6,
+      "pct_range_narrow": 0.0,
+      "box_median_usd": 7.3,
+      "box_median_pct_of_price": 0.405
+    },
+    "2023": {
+      "n_days": 257,
+      "pct_pass": 98.8,
+      "pct_range_wide": 0.8,
+      "pct_range_narrow": 0.4,
+      "box_median_usd": 7.16,
+      "box_median_pct_of_price": 0.367
+    },
+    "2024": {
+      "n_days": 259,
+      "pct_pass": 92.7,
+      "pct_range_wide": 6.6,
+      "pct_range_narrow": 0.8,
+      "box_median_usd": 11.61,
+      "box_median_pct_of_price": 0.465
+    },
+    "2025": {
+      "n_days": 258,
+      "pct_pass": 73.3,
+      "pct_range_wide": 26.7,
+      "pct_range_narrow": 0.0,
+      "box_median_usd": 25.08,
+      "box_median_pct_of_price": 0.722
+    },
+    "2026": {
+      "n_days": 139,
+      "pct_pass": 41.0,
+      "pct_range_wide": 58.3,
+      "pct_range_narrow": 0.7,
+      "box_median_usd": 50.97,
+      "box_median_pct_of_price": 1.166
+    }
+  },
+  "morning_fade_test": {
+    "n_days": 255,
+    "winrate": 0.208,
+    "expectancy_R_before_costs": -0.584,
+    "note": "fade upper edge of 00-02Z box during 02-06Z, RR~1:1 — breakeven needs 50%"
+  }
+}

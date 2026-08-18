@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>วิทยายุทธ — ฉบับเข้าใจง่าย</title>
+<style>
+  :root{
+    --gold:#b8860b; --gold-soft:#d4a72c; --ink:#241f16; --muted:#6b6153;
+    --paper:#faf6ee; --card:#ffffff; --line:#e7ddc9; --green:#2e7d5b; --red:#b3402f;
+    --blue:#2f6fb3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:'Leelawadee UI','Sarabun','Tahoma',sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px; margin:0 auto; padding:28px 20px 80px}
+  header.hero{
+    background:linear-gradient(135deg,#2a2318,#3d3320); color:#f6eeda;
+    border-radius:18px; padding:34px 30px; margin-bottom:26px;
+    box-shadow:0 10px 30px rgba(40,30,10,.18);
+  }
+  header.hero h1{margin:0 0 6px; font-size:1.9rem; letter-spacing:.5px}
+  header.hero .sub{color:#e2cf9d; font-size:1.02rem}
+  header.hero .tag{display:inline-block; margin-top:14px; background:rgba(212,167,44,.2);
+    border:1px solid rgba(212,167,44,.5); color:#f0dca6; padding:4px 12px; border-radius:20px; font-size:.85rem}
+  h2{font-size:1.3rem; margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--line)}
+  h2 .n{display:inline-flex; width:30px; height:30px; margin-right:10px; border-radius:50%;
+    background:var(--gold); color:#fff; align-items:center; justify-content:center; font-size:.95rem; vertical-align:middle}
+  .big-idea{background:var(--card); border-left:6px solid var(--gold); border-radius:12px;
+    padding:20px 24px; font-size:1.12rem; box-shadow:0 3px 12px rgba(0,0,0,.05)}
+  .big-idea b{color:var(--gold)}
+  p{margin:10px 0}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:8px}
+  .fam{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .fam .ico{font-size:1.6rem}
+  .fam h3{margin:6px 0 4px; font-size:1.05rem}
+  .fam .use{color:var(--ink); font-weight:600}
+  .fam .role{color:var(--muted); font-size:.92rem; margin-top:4px}
+  .pill{display:inline-block; font-size:.74rem; padding:2px 9px; border-radius:20px; margin-top:8px; font-weight:600}
+  .pill.attack{background:#fbe9d0; color:#a35a12}
+  .pill.filter{background:#e2ecf7; color:#2f6fb3}
+  .pill.shield{background:#e6f2ea; color:#2e7d5b}
+  .pill.done{background:#e6f2ea; color:#2e7d5b}
+  .diagram{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; text-align:center}
+  .diagram .row{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; align-items:center; margin:6px 0}
+  .box{padding:8px 14px; border-radius:10px; font-size:.9rem; font-weight:600}
+  .box.trig{background:var(--gold); color:#fff}
+  .box.filt{background:#eef3f9; color:#2f6fb3; border:1px solid #cfe0f0}
+  .arrow{color:var(--muted); font-size:1.3rem}
+  .callout{border-radius:14px; padding:18px 22px; margin-top:10px}
+  .callout.truth{background:#fff7e8; border:1px solid #f0d99a}
+  .callout.answer{background:#eef5f0; border:1px solid #cfe5d7}
+  .callout.q{background:#eef2f8; border:1px solid #cdddef}
+  .callout h3{margin:0 0 8px}
+  .qbox{background:var(--card); border:2px dashed var(--blue); border-radius:14px; padding:18px 22px; margin-top:14px}
+  .qbox .label{display:inline-block; background:var(--blue); color:#fff; padding:2px 10px; border-radius:6px; font-size:.8rem; font-weight:700}
+  .qbox .ask{font-size:1.12rem; font-weight:700; margin:10px 0 6px}
+  .decided{display:flex; gap:10px; align-items:flex-start; background:#e9f4ee; border:1px solid #c9e6d5;
+    border-radius:10px; padding:12px 16px; margin:8px 0}
+  .decided .chk{color:var(--green); font-size:1.2rem; font-weight:800}
+  table{width:100%; border-collapse:collapse; margin-top:12px; background:var(--card); border-radius:12px; overflow:hidden}
+  th,td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); font-size:.94rem; vertical-align:top}
+  th{background:#f1e9d6; color:var(--ink)}
+  .timeline{list-style:none; padding:0; margin:12px 0 0}
+  .timeline li{position:relative; padding:0 0 16px 30px; border-left:2px solid var(--line); margin-left:8px}
+  .timeline li:last-child{border-left-color:transparent}
+  .timeline .dot{position:absolute; left:-8px; top:2px; width:14px; height:14px; border-radius:50%; background:var(--gold); border:2px solid #fff}
+  .timeline .now{background:var(--green)}
+  .timeline .wait{background:var(--muted)}
+  .small{color:var(--muted); font-size:.86rem}
+  code{background:#f2ece0; padding:1px 6px; border-radius:5px; font-size:.88em}
+  @media (prefers-color-scheme: dark){
+    :root{--paper:#1a1712; --card:#241f18; --ink:#ece3d2; --muted:#a99f8c; --line:#3a3226}
+    th{background:#2e2719}
+    .big-idea,.diagram,.fam{box-shadow:none}
+    .callout.truth{background:#2e2717; border-color:#4a3d1e}
+    .callout.answer{background:#1e2b23; border-color:#2f4c3b}
+    .callout.q{background:#1e2634; border-color:#2f4463}
+    .decided{background:#1e2b23; border-color:#2f4c3b}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>วิทยายุทธ ⚔️ ฉบับเข้าใจง่าย</h1>
+  <div class="sub">แผนเทรดทอง (AITrade lane Fable) — อธิบายให้คุณTop แบบไม่ศัพท์เยอะ</div>
+  <div class="tag">พอร์ต $100 · เสี่ยง $1/ไม้ · Exness Standard Cent · 15 ก.ค. 2026</div>
+</header>
+
+<div class="big-idea">
+  🎯 <b>ไอเดียใหญ่ 1 ประโยค:</b> เราจะไม่เดาว่า "ทองจะขึ้นหรือลง" — เราจะ <b>ทดสอบด้วยข้อมูลจริง</b> ว่ามีวิธีเทรดไหนที่
+  <b>ชนะการซื้อเก็บเฉย ๆ (buy &amp; hold) หลังหักต้นทุนจริงทุกบาท</b> ถ้าไม่มี = เราจะบอกตรง ๆ ว่า "อย่าเทรด" (นั่นก็คือคำตอบที่ดี — ประหยัดทั้งเงินและเวลา)
+</div>
+
+<h2><span class="n">1</span>edge (ความได้เปรียบ) คืออะไรในตำรานี้</h2>
+<p>คนส่วนใหญ่คิดว่า edge = "อ่านกราฟเก่ง" หรือ "มีอินดิเคเตอร์ลับ" — <b>ผิด</b>. ในตำรานี้:</p>
+<div class="callout answer">
+  <b>edge = กำไรเฉลี่ยเป็นบวก หลังหักต้นทุนจริง ที่ยัง<u>ชนะทั้ง buy&amp;hold และการถือตามเทรนด์แบบง่าย ๆ</u></b> — ไม่ใช่ % ชนะสวย ๆ ไม่ใช่กราฟย้อนหลังสวย ๆ ไม่ใช่ความรู้สึก
+</div>
+<p>สูตรแม่ที่ยึดทั้งเล่ม (นักคณิตศาสตร์การเงินชื่อ Grinold): <b>ความเก่ง = ความแม่นต่อครั้ง × √(จำนวนไม้ที่เทรด)</b> —
+แปลว่าอยากเก่งขึ้นต้อง (ก) แม่นขึ้น หรือ (ข) เทรดบ่อยขึ้นแบบอิสระ. บนทอง<b>ตัวเดียว</b> ทางที่เทรดบ่อยได้คือ "เทรดรายวัน" → เลยเป็นท่าหลัก</p>
+
+<h2><span class="n">2</span>6 ครอบครัวหลักฐาน (ที่บอสแนะนำ) = เราใช้อะไร</h2>
+<div class="grid">
+  <div class="fam"><div class="ico">📈</div><h3>① นิสัยของราคา</h3>
+    <div class="use">ORB (ราคาทะลุกรอบตอนตลาดเปิด) + Straddle ดักสองฝั่ง</div>
+    <div class="role">ท่าเดียวที่ "กดเข้าไม้" ได้จริง</div>
+    <span class="pill attack">⚔️ ท่าบุกหลัก</span></div>
+
+  <div class="fam"><div class="ico">📐</div><h3>② โครงสร้างราคา</h3>
+    <div class="use">จุดสวิงไว้วาง SL/เลื่อนกำไร + Wyckoff/Volume Profile</div>
+    <div class="role">บอก "ที่วางกันขาดทุน" + ห้ามเทรดสวนโครงสร้าง</div>
+    <span class="pill filter">🛡 ตัวกรอง</span></div>
+
+  <div class="fam"><div class="ico">🌊</div><h3>③ อารมณ์ตลาด</h3>
+    <div class="use">COT — ฐานะกองทุนใหญ่ (ดูโซนสุดขั้ว)</div>
+    <div class="role">ห้ามเข้าตามฝูงชนตอนแน่นสุด (ไม่ใช่ปุ่มซื้อ)</div>
+    <span class="pill filter">🛡 ตัวกรอง</span></div>
+
+  <div class="fam"><div class="ico">📰</div><h3>④ ข่าว</h3>
+    <div class="use">ปฏิทินข่าวแดง (NFP/CPI/FOMC)</div>
+    <div class="role">วันข่าว = หลบ ไม่เทรด (ค่าสเปรดถ่าง 5–10 เท่า)</div>
+    <span class="pill shield">🚫 โล่</span></div>
+
+  <div class="fam"><div class="ico">🏦</div><h3>⑤ ปัจจัยพื้นฐาน</h3>
+    <div class="use">ดอกเบี้ยจริง (real yield), ค่าเงินดอลลาร์, แบงก์ชาติซื้อทอง</div>
+    <div class="role">บริบทภาพใหญ่ (ยังต้องสร้างเครื่องมือดึงข้อมูล)</div>
+    <span class="pill filter">🛡 บริบท/กรอง</span></div>
+
+  <div class="fam"><div class="ico">🧠</div><h3>⑥ จิตวิทยา</h3>
+    <div class="use">ระบบวินัยบังคับด้วยโค้ด (แพ้ 2 ไม้จบวัน, เสี่ยงคงที่, จด thesis)</div>
+    <div class="role">เกราะกันตัวเองพัง — <b>เสร็จแล้ว 100%</b> (617 เทสต์ผ่าน)</div>
+    <span class="pill done">✅ เสร็จแล้ว</span></div>
+</div>
+
+<h2><span class="n">3</span>หัวใจของแผน: 1 ท่าบุก + ตัวกรองหลายชั้น</h2>
+<p>เราจะ<b>ไม่</b>เอาทุกครอบครัวมารวมเป็น "คะแนน" แล้วกดซื้อ (วิธีนั้นทำให้หลอกตัวเองง่าย — บทเรียนจาก scoring engine ของบอส). แต่ใช้แบบ <b>ด่านตรวจ</b>: ท่าบุกยิงสัญญาณ แล้วผ่านด่านกรองทีละชั้น เจอ "ไม่" ที่ชั้นไหนก็หยุด</p>
+<div class="diagram">
+  <div class="row"><span class="box filt">🚫 วันข่าว?</span><span class="arrow">→</span>
+    <span class="box filt">🌊 ฝูงชนแน่นสุด?</span><span class="arrow">→</span>
+    <span class="box filt">📐 สวนโครงสร้าง?</span><span class="arrow">→</span>
+    <span class="box trig">📈 สัญญาณเข้า</span></div>
+  <div class="small" style="margin-top:10px">ผ่านทุกด่าน → เข้าไม้ · เสี่ยง <b>$1 คงที่เสมอ</b> (ไม่มีครอบครัวไหนเพิ่มขนาดไม้ได้)</div>
+</div>
+<p class="small">เหตุผล: ตัวกรองแบบใช่/ไม่ใช่ แทบไม่ต้องจูนตัวเลข = โอกาสหลอกตัวเองต่ำ เหมาะกับข้อมูลทองตัวเดียวที่มีไม่เยอะ · และทุกตัวกรองต้อง "พิสูจน์ว่ามีประโยชน์จริง" ก่อนถึงจะได้ใช้ (ไม่ใส่มั่ว ๆ เผื่อไว้)</p>
+
+<h2><span class="n">4</span>ความจริงที่ต้องรู้ก่อน (ตำราเขียนไว้ตรง ๆ)</h2>
+<div class="callout truth">
+  <h3>⚖️ โอกาสสำเร็จ ~20–35%</h3>
+  <p>โอกาสที่จะเจอ "อย่างน้อย 1 กลยุทธ์ที่ผ่านการตรวจเต็มรูป" ประมาณ <b>20–35%</b> — ต่ำแต่ไม่ใช่ศูนย์</p>
+  <p><b>ผลที่น่าจะเป็นที่สุด = ไม่มีวิธีไหนชนะการซื้อเก็บเฉย ๆ</b> ถ้าออกมาแบบนั้น คำแนะนำคือ "ไม่เทรด ถือเงิน/ซื้อเก็บ" — <b>นั่นคือชัยชนะ</b> เพราะเรารู้คำตอบด้วยเงินทดสอบ $0 (ไม่เสียเงินจริงสักบาท)</p>
+</div>
+
+<h2><span class="n">5</span>ตอบคำถามคุณTop</h2>
+
+<div class="callout answer">
+  <h3>❓ ข้อ 1 — "กลางคืนตลาดไม่วิ่ง ไม่ควรเล่น จะทำยังไง?"</h3>
+  <p>✅ <b>แผนกันไว้แล้วอัตโนมัติ — ระบบจะไม่บังคับเทรดวันที่ตลาดนิ่ง:</b></p>
+  <ul>
+    <li><b>ท่า ORB</b> เข้าเฉพาะตอนราคา<b>ทะลุกรอบ</b> — ถ้าตลาดนิ่ง ราคาไม่ทะลุ = ไม่มีไม้เข้าเลย (กรองตัวเอง)</li>
+    <li><b>ท่า Straddle</b> มีตัวกรองตรง ๆ: ถ้ากรอบราคาช่วงนั้น<b>แคบเกินไป</b> (ตลาดไม่วิ่ง) → <b>ข้ามวันนั้น</b> ไม่เทรด · ระบบนับไว้ด้วยว่าข้ามเพราะอะไร</li>
+    <li>ตกลงเรื่อง <b>EA ปิดไม้ตามเวลาอัตโนมัติ</b> แล้ว (คุณไม่ต้องตื่นมาปิดตอนตี 3–4) — สโคปพอ ๆ กับ EA lock-profit ที่เราเคยทำสำเร็จ</li>
+  </ul>
+  <p class="small">สรุป: คุณไม่ต้องเฝ้าคัดว่าคืนไหนควรเล่น — กฎในระบบคัดให้เอง วันไหนไม่วิ่งก็ไม่เข้า</p>
+</div>
+
+<div class="callout answer" style="margin-top:14px">
+  <h3>❓ ข้อ 4 — "F0 ทำอะไร ทำไมเป็นคอขวด แบ่งขนานไม่ได้เหรอ?"</h3>
+  <p><b>F0 คือ:</b> คุณTop เปิดบัญชี Exness Standard Cent → ฝาก 3,000฿ → เปิดหน้าทองในโปรแกรม MT5 → <b>แคปหน้า "Symbol Specification"</b> (ค่าสเปรด/ค่าสวอป/ขนาดสัญญา/ชื่อสัญลักษณ์) ส่งให้ผมกรอกลงไฟล์ตั้งค่า — ใช้เวลา ~20 นาทีหน้าจอ</p>
+  <p><b>ทำไมเป็นคอขวด:</b> ตัวเลข<b>ต้นทุนจริง</b>ทั้งหมดมาจากที่นี่ที่เดียว ถ้าไม่มี เราทดสอบได้แค่ด้วยตัวเลขปลอม (ซึ่งกฎห้ามเอามาสรุปผล) — งานที่ต้องใช้ต้นทุนจริง (สรุปผล backtest, ตัวคำนวณขนาดไม้) เลยต้องรอ</p>
+  <p><b>แบ่งขนานได้ไหม?</b> ตัว "เปิดบัญชี+ฝาก+แคป" เป็นงานก้อนเดียวของเจ้าของบัญชี แบ่งคนทำไม่ได้ (มันคือบัญชีคุณ) — <b>แต่</b>แผนวางให้งานอื่น<b>วิ่งขนานไปพร้อมกันได้เลย</b> โดยไม่รอ F0:</p>
+  <ul>
+    <li>🟢 <b>เตรียมข้อมูล</b> (ดึงราคาทองย้อนหลัง, ปฏิทินข่าว, ตัวเลขเศรษฐกิจ) — เริ่มวันนี้ได้</li>
+    <li>🟢 <b>ทดสอบ IC</b> (เช็คว่าสัญญาณทำนายได้ไหม) — ทำได้เลย ไม่ใช้ต้นทุน · <b>นี่คือสัญญาณเตือนราคาถูก</b>: ถ้าท่าหลักไม่เวิร์กตั้งแต่ตรงนี้ เรารู้ก่อนเสียแรง</li>
+  </ul>
+  <p class="small">เปรียบเทียบ: F0 = ไปเอา "ใบราคาจริง" จากร้าน — เตรียมวัตถุดิบ/สูตรรอไว้ก่อนได้ แต่คิดบิลสุดท้ายไม่ได้จนกว่าจะมีใบราคาจริง และคนไปเอาได้แค่เจ้าของบัญชี</p>
+</div>
+
+<h2><span class="n">6</span>2 คำถามที่ขอถามใหม่ให้ง่าย</h2>
+
+<div class="qbox">
+  <span class="label">คำถาม A (เดิมข้อ 2)</span>
+  <div class="ask">ข้อมูลที่เอามาทดสอบ เราใช้ของ<b>ฟรีทั้งหมด</b> โอเคไหม?</div>
+  <p>ราคาทองย้อนหลัง, ปฏิทินข่าว, ตัวเลขเศรษฐกิจ — มีแหล่งฟรีที่ดีพอครบแล้ว ไม่ต้องเสียเงินซื้อ · (ข้อมูลระดับพรีเมียมอย่าง "ปริมาณซื้อขายจริงจาก COMEX" ต้องจ่ายเงิน — ตำราแนะว่า<b>ยังไม่จำเป็น</b> ค่อยพิจารณาทีหลังถ้าอยากได้)</p>
+  <p class="small">👉 ตอบแค่ "ฟรีพอ" หรือ "อยากให้มีงบซื้อข้อมูล"</p>
+</div>
+
+<div class="qbox">
+  <span class="label">คำถาม B (เดิมข้อ 5)</span>
+  <div class="ask">ครอบครัว "ปัจจัยพื้นฐาน" (⑤) — จะให้<b>เริ่มเตรียมไว้เลย</b> หรือ<b>รอดูผลท่าหลักก่อน</b>?</div>
+  <p>ครอบครัวนี้ต้องสร้างเครื่องมือดึงข้อมูลใหม่ 1 ชิ้น (ดอกเบี้ยจริง/ค่าเงิน) · ตำราแนะให้ <b>เริ่มเตรียมไว้เลย</b> เพราะยังไงก็ต้องมี และมีตัวกันไม่ให้เสียเวลาเปล่าอยู่แล้ว · แต่ถ้าอยากประหยัดแรงตอนนี้ รอดูผลท่าหลักก่อนก็ได้</p>
+  <p class="small">👉 ตอบแค่ "เตรียมเลย" หรือ "รอผลท่าหลักก่อน"</p>
+</div>
+
+<h2><span class="n">7</span>สิ่งที่คุณเคาะแล้ววันนี้</h2>
+<div class="decided"><span class="chk">✓</span><div><b>ข้อ 1 — EA ปิดไม้อัตโนมัติ</b> + ระบบคัดวันตลาดนิ่งให้เอง (คุณไม่ต้องตื่นมาเฝ้า)</div></div>
+<div class="decided"><span class="chk">✓</span><div><b>ข้อ 3 — ให้ Rex/Rey ปรับ "งบทดลองกลยุทธ์" เองได้</b> (บันทึกเหตุผลก่อนทำ + สรุปให้คุณดู ไม่ต้องเคาะทุกครั้ง)</div></div>
+
+<h2><span class="n">8</span>แผนถัดไป (ลำดับงาน)</h2>
+<ul class="timeline">
+  <li><span class="dot now"></span><b>ตอนนี้ทำได้เลย</b> — เตรียมข้อมูล + ทดสอบ IC (ไม่ต้องรอใคร) · <span class="small">รู้เร็วว่าท่าหลักมีลุ้นไหม</span></li>
+  <li><span class="dot wait"></span><b>F0 (คุณTop ~20 นาที)</b> — เปิดบัญชี Cent + แคปค่าต้นทุนจริง · <span class="small">ปลดล็อกการสรุปผลทั้งหมด</span></li>
+  <li><span class="dot wait"></span><b>F1 (กำลังทำ)</b> — ระบบตรวจ audit card + หลักฐาน 6 ครอบครัว · <span class="small">ติดกำแพงเทคนิคอยู่ — รอคุณเคาะวิธีปลดล็อก</span></li>
+  <li><span class="dot wait"></span><b>F2</b> — ทดสอบกลยุทธ์จริงหักต้นทุน → ตัดสิน "เทรดท่าไหน / ไม่เทรด"</li>
+  <li><span class="dot wait"></span><b>F3 → F4 (เดโม 1 เดือน) → F5 (เงินจริง)</b> — เงินจริงต้องผ่านครบทุกด่าน + คุณเคาะแยก</li>
+</ul>
+
+<p class="small" style="margin-top:30px; border-top:1px solid var(--line); padding-top:14px">
+📄 แผนฉบับเต็ม (ละเอียดระดับสูตร) อยู่ที่ <code>plan/fable/wuxia.md</code> · ไฟล์นี้เป็นฉบับอธิบายง่าย · จัดทำ 15 ก.ค. 2026
+</p>
+
+</div>
+</body>
+</html>

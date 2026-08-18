@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AITrade — ให้ AI ดู "รูปกราฟ" หรือ "ตัวเลข" ตัดสินเทรด?</title>
+<style>
+  :root{
+    --bg:#0f1419; --card:#1a212b; --card2:#222c38; --ink:#e7edf3; --muted:#9aa7b4;
+    --line:#2d3947; --green:#34d399; --red:#f87171; --amber:#fbbf24; --blue:#60a5fa;
+    --accent:#e2483d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI","Sarabun","Tahoma",sans-serif;line-height:1.65;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:40px 24px 80px}
+  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:13px;
+    text-transform:uppercase;margin:0 0 6px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 8px}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 28px}
+  .verdict{background:linear-gradient(135deg,#1e2a22,#1a212b);border:1px solid #2f5a44;
+    border-radius:14px;padding:22px 24px;margin:0 0 32px}
+  .verdict h2{margin:0 0 8px;font-size:19px;color:var(--green)}
+  .verdict p{margin:0;font-size:16px}
+  h2.sec{font-size:20px;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:8px 0;font-size:15px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  td.score-bad{color:var(--red);font-weight:700}
+  td.score-mid{color:var(--amber);font-weight:700}
+  td.score-good{color:var(--green);font-weight:700}
+  .keep{color:var(--green)} .cut{color:var(--red)}
+  ul{margin:8px 0;padding-left:22px} li{margin:7px 0}
+  .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px;
+    margin-right:6px}
+  .pill.keep{background:#193a2b;color:var(--green)}
+  .pill.cut{background:#3a1f1f;color:var(--red)}
+  .agree{background:var(--card2);border-left:4px solid var(--amber);padding:14px 18px;
+    border-radius:8px;margin:14px 0;font-size:15px}
+  .ev{font-size:14px}
+  .ev a{color:var(--blue);text-decoration:none;word-break:break-all}
+  .ev a:hover{text-decoration:underline}
+  .src{color:var(--muted);font-size:12px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.two{grid-template-columns:1fr}}
+  .col h3{margin:0 0 10px;font-size:16px}
+  .col.pro h3{color:var(--blue)} .col.con h3{color:var(--green)}
+  footer{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);
+    padding-top:16px}
+  .big{font-size:15px}
+  strong{color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">AITrade · บทวิเคราะห์ตัดสินใจ · ภายในทีม</p>
+  <h1>ให้ AI ตัดสินเทรดจาก "รูปกราฟ" หรือ "ตัวเลข"?</h1>
+  <p class="sub">ตอบดีไซน์ที่บอสเสนอ (AI ดู <code>latest.png</code> แล้วตัดสินใจ) · เวอร์ชัน 2026-06-27 · วิเคราะห์โดยตีกัน 2 ฝั่งก่อนสรุป</p>
+
+  <div class="verdict">
+    <h2>✅ คำตัดสิน</h2>
+    <p><strong>ใช้ "ตัวเลข" ตัดสินใจตามเดิม — ไม่เปลี่ยนไปใช้รูป และไม่ต้อง A/B test.</strong>
+    กลไกส่งคำสั่งของบอส (file-drop + EA + กันคำสั่งซ้ำ + status ตีกลับ) <span class="keep">เก็บไว้ทั้งหมด ดีมาก</span> —
+    แต่ส่วน "AI ดูรูปแล้วตัดสิน" <span class="cut">ตัดทิ้ง</span> เพราะมันพัง backtest gate ที่เราสร้างเอง และหลักฐานชี้ว่า AI อ่านกราฟยังแพ้การป้อนตัวเลขชัด ๆ</p>
+  </div>
+
+  <h2 class="sec">1. ดีไซน์บอส — ส่วนไหนเก็บ ส่วนไหนตัด</h2>
+  <div class="card big">
+    <p><span class="pill keep">เก็บ</span> <strong>กลไกส่งคำสั่ง (ดีจริง):</strong></p>
+    <ul>
+      <li><strong>เพดานความปลอดภัย hardcode ในตัว EA</strong> อิสระจาก AI — AI เพี้ยน/หลอน เพดานก็ยังกั้น (defense-in-depth)</li>
+      <li><strong>รหัสคำสั่งไม่ซ้ำ + ย้ายไป done</strong> — กันบั๊กคลาสสิก "เปิดไม้ซ้ำจากใบสั่งเดิม" ที่ล้างพอร์ตได้ใน 5 นาที</li>
+      <li><strong>status.json ตีกลับ</strong> — AI อ่านความจริงก่อนคิดทุกรอบ ไม่เดาจากที่ตัวเองสั่งไป (ตรงกฎเหล็ก #2 ของเรา)</li>
+    </ul>
+    <p style="margin-top:16px"><span class="pill cut">ตัด</span> <strong>"AI ดูรูปกราฟ <code>latest.png</code> แล้วตัดสินใจ"</strong> — ดูเหตุผลด้านล่าง</p>
+  </div>
+
+  <h2 class="sec">2. ผลตีกัน 2 ฝั่ง (subagent วิเคราะห์อิสระ)</h2>
+  <p class="big">ให้ทีมแตกเป็น 2 ฝั่ง ฝั่งหนึ่งเชียร์รูปสุดตัว อีกฝั่งค้านสุดตัว แล้วให้คะแนนความแข็งแรงของข้อโต้แย้งตัวเอง:</p>
+  <table>
+    <tr><th>กรณี</th><th>ทนายฝั่งเชียร์รูป</th><th>ทนายฝั่งค้านรูป</th></tr>
+    <tr><td><strong>รูป <u>แทน</u> ตัวเลข</strong><br><span class="src">= สิ่งที่ดีไซน์บอสเสนอ</span></td><td class="score-bad">35 / 100</td><td class="score-good">82 / 100</td></tr>
+    <tr><td><strong>รูป <u>เสริม</u> ตัวเลข</strong><br><span class="src">(fusion — ใช้คู่กัน)</span></td><td class="score-mid">60 / 100</td><td class="src">"มีค่าจริงเฉพาะงานวิจัย / คนเทรดมือ"</td></tr>
+  </table>
+  <div class="agree">
+    <strong>จุดที่ทั้งสองฝั่งเห็นตรงกัน (สำคัญสุด):</strong> "รูป<u>แทน</u>ตัวเลข = แย่" —
+    แม้แต่ทนายฝั่งเชียร์รูปยังให้แค่ <strong>35/100</strong> เอง เพราะดีไซน์บอสคือ framing "ดูรูปแล้วตัดสิน" ซึ่งเป็นแบบ "แทน" พอดี
+  </div>
+
+  <h2 class="sec">3. ทำไมไม่ต้อง A/B test</h2>
+  <div class="card big">
+    <ol>
+      <li><strong>รูปเพิ่มข้อมูลไม่ได้ (ปิดประตู):</strong> กราฟ render มาจากตัวเลขที่เรามีอยู่แล้วเป๊ะ ๆ — ตามหลัก <em>data-processing inequality</em> การแปลงข้อมูลเดิมเพิ่มสัญญาณไม่ได้ ได้แค่เพิ่ม noise (ชั้นเดารูป→เดาเลขกลับ). คือเอาเลขที่แม่นอยู่แล้วไปทำให้เบลอ</li>
+      <li style="margin-top:10px"><strong>รูปพัง gate ที่เราสร้างเอง:</strong> T5 เราลงทุนทำ DSR / walk-forward / Monte Carlo — ทั้งหมดต้อง <em>input เดิม → ผลเดิม (deterministic)</em>. แต่รูปมี variance จาก theme/DPI/scale/ช่วงแกน + LLM ไม่ deterministic แม้ temp 0 → <strong>backtest ไม่ได้ = พิสูจน์ว่าไม่โกงไม่ได้</strong>. ฝั่งรูปจะสอบ DSR ไม่ผ่านตั้งแต่แรก เลยไม่มีอะไรให้เทียบ</li>
+      <li style="margin-top:10px"><strong>อ่านผิดแบบเงียบ ตรวจสอบย้อนไม่ได้:</strong> ถ้า AI อ่านราคา/แนวรับผิดจากรูป เรากู้ตัวเลขที่มัน "เห็น" กลับมาไม่ได้. ตัวเลขป้อนตรงเทสต์ได้ (assert RSI=31.2 ได้ แต่ assert "มันเห็นไส้เทียนเป็นเท่าไหร่" ไม่ได้)</li>
+    </ol>
+  </div>
+
+  <h2 class="sec">4. หลักฐานจริง (ไม่ใช่ลางสังหรณ์)</h2>
+  <div class="two">
+    <div class="col con card">
+      <h3>📊 หลักฐานฝั่งค้านรูป</h3>
+      <ul class="ev">
+        <li><strong>ChartQAPro 2025:</strong> โมเดล frontier อ่านกราฟจริงได้แค่ <strong>41–56%</strong> (Claude Sonnet 3.5 = 55.8%, GPT-4o = 41.7%) ทั้งที่เกณฑ์ยัง "ให้อภัย ±5%" แล้ว<br><a href="https://arxiv.org/html/2504.05506v2">arxiv.org/html/2504.05506v2</a></li>
+        <li><strong>กราฟการเงินเฉพาะ:</strong> GPT-4o อ่าน chart <strong>54.5%</strong> vs table <strong>67.9%</strong> → ป้อนตัวเลขชนะรูป<br><a href="https://arxiv.org/pdf/2506.13055">arxiv.org/pdf/2506.13055</a></li>
+        <li><strong>ประเภท error:</strong> ~37% เป็น perceptual error (อ่านแนว/legend/ตำแหน่งผิด)<br><a href="https://arxiv.org/pdf/2501.04150">arxiv.org/pdf/2501.04150</a></li>
+        <li><strong>LLM ไม่ deterministic แม้ temp 0</strong> (ลำดับ floating-point / batching / hardware)<br><span class="src">vincentschmalbach.com · arxiv 2601.06118</span></li>
+      </ul>
+    </div>
+    <div class="col pro card">
+      <h3>🖼️ หลักฐานฝั่งเชียร์รูป (อ่อนกว่า)</h3>
+      <ul class="ev">
+        <li><strong>FinAgent (KDD 2024):</strong> agent multimodal (รูป+เลข+ข่าว) อ้าง +36% กำไร <em>แต่ไม่เคยแยกทดสอบ "รูปอย่างเดียว"</em> → พิสูจน์ไม่ได้ว่ารูปเป็นตัวช่วย<br><a href="https://arxiv.org/abs/2402.18485">arxiv.org/abs/2402.18485</a></li>
+        <li><strong>CNN อ่านแท่งเทียน:</strong> ความแม่น 88–92% <em>แต่เป็น classification ไม่ใช่กำไรจริง + กลิ่น overfit/leakage</em></li>
+        <li><strong>ฉันทามติงานวิจัย:</strong> fusion (รูป+เลข) &gt; อย่างใดอย่างหนึ่ง; <strong>รูปล้วนมัก overfit</strong> และแทบไม่เคยชนะตัวเลขแบบ standalone</li>
+      </ul>
+      <p class="src" style="margin-top:10px">→ จุดแข็งจริงเดียวของรูป = "ไม่ต้อง hardcode ทุก pattern เอง (gestalt)" — แต่เรามี numeric feature pipeline (T2) อยู่แล้ว จุดขายเลยซ้ำซ้อนครึ่งนึง</p>
+    </div>
+  </div>
+
+  <h2 class="sec">5. "แล้วแท่งเทียน / สูตร / แพทเทิร์น จะอ่านยังไงถ้าไม่ดูรูป?"</h2>
+  <p class="big">คำถามที่เจอบ่อยสุด — คำตอบ: <strong>ทำได้หมด และแม่นกว่าดูรูปด้วยซ้ำ เพราะแท่งเทียนทุกแท่ง "คือตัวเลขอยู่แล้ว" รูปแค่เป็นภาพวาดของมัน</strong></p>
+  <div class="card">
+    <p class="big" style="margin-top:0"><strong>แท่งเทียน 1 แท่ง = ตัวเลข 4 ตัว</strong> (เปิด/สูงสุด/ต่ำสุด/ปิด = OHLC) — "รูปทรง" ที่ตาเห็น คือเลขาคณิตของ 4 ตัวนี้:</p>
+    <table>
+      <tr><th>สิ่งที่ตาเห็นในรูป</th><th>จริง ๆ คือการคำนวณ</th></tr>
+      <tr><td>แท่งยาว/สั้น (ตัวเทียน)</td><td><code>|Close − Open|</code> ใหญ่/เล็ก</td></tr>
+      <tr><td>ไส้ล่างยาว (ค้อน/hammer)</td><td><code>Low</code> ห่างจากตัวเทียนมาก</td></tr>
+      <tr><td>โดจิ (doji, ลังเล)</td><td><code>|Close − Open|</code> เล็กมากเทียบ <code>High−Low</code></td></tr>
+      <tr><td>แท่งกลืน (engulfing)</td><td>ตัวเทียนวันนี้คลุมตัวเทียนเมื่อวาน → เทียบเลข 2 แท่ง</td></tr>
+    </table>
+    <p class="src">ตัวอย่าง — โดจิ = โค้ดบรรทัดเดียว: <code>is_doji = abs(close-open) &lt;= 0.1 * (high-low)</code></p>
+  </div>
+  <div class="card">
+    <p class="big" style="margin-top:0"><strong>พวก "ตีโจทย์จากกราฟ" ระดับสูง ก็ทำจากตัวเลขได้:</strong></p>
+    <table>
+      <tr><th>ดูเหมือนต้อง "มองรูป"</th><th>ทำจากตัวเลขยังไง</th></tr>
+      <tr><td>แนวรับ–แนวต้าน (S/R)</td><td>หาราคาที่ High/Low ชนกระจุกกันบ่อย ๆ</td></tr>
+      <tr><td>เส้นเทรนด์ (trendline)</td><td>ลากเส้นผ่านจุด swing = linear regression</td></tr>
+      <tr><td>RSI / MACD / เส้นค่าเฉลี่ย</td><td><strong>เป็นสูตรคณิตล้วน ไม่เคยต้องใช้รูปอยู่แล้ว</strong></td></tr>
+      <tr><td>Divergence (ราคาขึ้น RSI ลง)</td><td>เทียบทิศ swing ของราคา vs ของ RSI</td></tr>
+      <tr><td>หัวไหล่ / ธง / สามเหลี่ยม</td><td>จับจากจุด swing (ยากขึ้นแต่ทำได้)</td></tr>
+    </table>
+    <p class="big" style="margin-bottom:0"><span class="keep">✅</span> <strong>เราทำแบบนี้อยู่แล้ว</strong> — T2 ดึง OHLCV, 2-engine (pandas-ta) คำนวณ RSI/MA/แพทเทิร์นจากตัวเลขให้ตอนนี้เลย ระบบเรา numeric-native มาตั้งแต่ต้น</p>
+  </div>
+  <div class="agree">
+    <strong>ซื่อสัตย์:</strong> มี pattern ฟัซซี่บางแบบ (รูปทรงเพี้ยน, gestalt "รู้พอเห็นแต่อธิบายเป็นกฎยาก") ที่เขียนเป็นเลข<u>ยากกว่า</u> — แต่ "ยากกว่า" ≠ "ทำไม่ได้" และ pattern พวกนี้ดันเป็นตัวที่ <strong>overfit ง่าย + พิสูจน์ยากสุด</strong> อยู่แล้ว (ตรงกับบทเรียน backtest: edge จริง = trend-following + risk mgmt ไม่ใช่จับ pattern แฟนซี)
+  </div>
+
+  <h2 class="sec">6. แล้วรูปมีที่ของมันตรงไหน?</h2>
+  <div class="card big">
+    <ul>
+      <li><span class="keep">✅</span> <strong>ให้คนดู (eyes-on):</strong> panel/dashboard โชว์กราฟให้เราตรวจ = ดีและจำเป็น</li>
+      <li><span class="keep">✅</span> <strong>research offline:</strong> อยากลองให้ vision อ่าน pattern เล่น ๆ แยกจาก live path ก็ได้ (ไม่แตะ DSR gate)</li>
+      <li><span class="cut">❌</span> <strong>ไม่ใช่ input ตัดสินใจของ AI ใน live loop</strong></li>
+    </ul>
+  </div>
+
+  <div class="verdict" style="margin-top:32px">
+    <h2>บรรทัดเดียวให้บอส</h2>
+    <p>กลไกส่งคำสั่งของพี่ <strong>เจ๋ง เก็บหมด</strong>. แต่ "AI ดูรูปตัดสิน" ขอใช้ <strong>ตัวเลขตามเดิม</strong> — ไม่ใช่เพราะดื้อ แต่เพราะมันพัง backtest gate (DSR/walk-forward) ที่เป็นเกราะกันโกงของระบบ และหลักฐาน vision อ่านกราฟยังแพ้ตัวเลขชัด ๆ. <strong>ตัวเลขเป็นไฟนอลสำหรับชั้นตัดสินใจ</strong></p>
+  </div>
+
+  <footer>
+    AITrade · เอกสารภายในทีม · วิเคราะห์โดย Rex (ตีกัน 2 subagent + ค้นหลักฐาน web) · 2026-06-27<br>
+    หมายเหตุ: ทั้งหมดยังอยู่ในเฟส demo · auto-trade (W4) + order path (T6) ยัง PAUSED รอ owner เคาะ legal/broker
+  </footer>
+
+</div>
+</body>
+</html>

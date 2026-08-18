@@ -1,0 +1,185 @@
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": false}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": false}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": false}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": false}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": false}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": false}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": false}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": false}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": false}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": false}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": false}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": false}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": false}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": false}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": false}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": false}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": false}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "D_trackb_XAUUSDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.14216296258953565, "n_trades": 354, "costs_final": true}
+{"strategy": "D_trackb_USDJPYc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.0423176848245038, "n_trades": 439, "costs_final": true}
+{"strategy": "D_trackb_EURJPYc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.011025094033228227, "n_trades": 439, "costs_final": true}
+{"strategy": "D_trackb_EURUSDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.04902246620058835, "n_trades": 338, "costs_final": true}
+{"strategy": "D_trackb_EURAUDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.11113229255510462, "n_trades": 453, "costs_final": true}
+{"strategy": "D_trackb_GBPUSDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.013946408072387178, "n_trades": 378, "costs_final": true}
+{"strategy": "D_trackb_AUDUSDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.06730212232371946, "n_trades": 471, "costs_final": true}
+{"strategy": "D_trackb_NZDJPYc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.028630028091290394, "n_trades": 451, "costs_final": true}
+{"strategy": "D_trackb_GBPNZDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.05236924577381758, "n_trades": 447, "costs_final": true}
+{"strategy": "D_trackb_CHFJPYc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.015802715580505736, "n_trades": 435, "costs_final": true}
+{"strategy": "D_trackb_EURNZDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.07429639178452661, "n_trades": 456, "costs_final": true}
+{"strategy": "D_trackb_GBPAUDc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.012697560389112723, "n_trades": 462, "costs_final": true}
+{"strategy": "D_trackb_GBPJPYc", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": -0.017108518067649306, "n_trades": 445, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 20}", "params": {"range_min": 15, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.08308897416017064, "n_trades": 149, "costs_final": true}
+{"strategy": "A{'range_min': 15, 'bias_ema': 50}", "params": {"range_min": 15, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.10505778122245696, "n_trades": 145, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 20}", "params": {"range_min": 30, "bias_ema": 20}, "mode": "disciplined", "sharpe": -0.02961887382562832, "n_trades": 125, "costs_final": true}
+{"strategy": "A{'range_min': 30, 'bias_ema': 50}", "params": {"range_min": 30, "bias_ema": 50}, "mode": "disciplined", "sharpe": -0.06612259038321167, "n_trades": 124, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 1}", "params": {"buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08080485542576744, "n_trades": 646, "costs_final": true}
+{"strategy": "D{'buffer': 0.0, 'max_attempts': 2}", "params": {"buffer": 0.0, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.07428875841158357, "n_trades": 786, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 1}", "params": {"buffer": 0.2, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.07523011178162653, "n_trades": 642, "costs_final": true}
+{"strategy": "D{'buffer': 0.2, 'max_attempts': 2}", "params": {"buffer": 0.2, "max_attempts": 2}, "mode": "disciplined", "sharpe": 0.05561493678779255, "n_trades": 777, "costs_final": true}
+{"strategy": "A+structure", "params": {}, "mode": "disciplined", "sharpe": -0.04738669037742654, "n_trades": 102, "costs_final": true}
+{"strategy": "A+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": -0.15082829027609282, "n_trades": 60, "costs_final": true}
+{"strategy": "A_prior_day_regime", "params": {}, "mode": "disciplined", "sharpe": 0.03273651552449281, "n_trades": 130, "costs_final": true}
+{"strategy": "D+structure", "params": {}, "mode": "disciplined", "sharpe": 0.06864112427837678, "n_trades": 614, "costs_final": true}
+{"strategy": "D+cot_extreme", "params": {}, "mode": "disciplined", "sharpe": 0.1061044791945718, "n_trades": 244, "costs_final": true}
+{"strategy": "D-news_off", "params": {}, "mode": "disciplined", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "A_raw", "params": {}, "mode": "raw", "sharpe": -0.05454041182821594, "n_trades": 143, "costs_final": true}
+{"strategy": "D_raw", "params": {}, "mode": "raw", "sharpe": 0.07101853952230132, "n_trades": 743, "costs_final": true}
+{"strategy": "B", "params": {"pullback_w": 5, "swing_lb": 10, "atr_mult": 2.0}, "mode": "disciplined", "sharpe": 0.1164895711602865, "n_trades": 102, "costs_final": true}
+{"strategy": "E{'ma_n': 100}", "params": {"ma_n": 100}, "mode": "disciplined", "sharpe": 0.13543774199949496, "n_trades": 46, "costs_final": true}
+{"strategy": "E{'ma_n': 150}", "params": {"ma_n": 150}, "mode": "disciplined", "sharpe": 0.15054523794333396, "n_trades": 29, "costs_final": true}
+{"strategy": "E{'ma_n': 200}", "params": {"ma_n": 200}, "mode": "disciplined", "sharpe": 0.12421769558378441, "n_trades": 32, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.052504413928697535, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.5, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.5, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.04704036382146998, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 2.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 2.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.050442085620181154, "n_trades": 759, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.1, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.1, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.10141646906238756, "n_trades": 607, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.2, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.2, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08488343917586888, "n_trades": 545, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.3, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.3, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08628201825552222, "n_trades": 474, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.052504413928697535, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.5, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.5, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.04704036382146998, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 2.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 2.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.050442085620181154, "n_trades": 759, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.1, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.1, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.10141646906238756, "n_trades": 607, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.2, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.2, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08488343917586888, "n_trades": 545, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.3, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.3, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08628201825552222, "n_trades": 474, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.052504413928697535, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 1.5, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 1.5, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.04704036382146998, "n_trades": 759, "costs_final": true}
+{"strategy": "T1_D_atr{'k_atr': 2.0, 'buffer': 0.0, 'max_attempts': 1}", "params": {"k_atr": 2.0, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.050442085620181154, "n_trades": 759, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.1, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.1, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.10141646906238756, "n_trades": 607, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.2, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.2, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08488343917586888, "n_trades": 545, "costs_final": true}
+{"strategy": "T2_D_adaptive_cap{'exclude_pct': 0.3, 'buffer': 0.0, 'max_attempts': 1}", "params": {"exclude_pct": 0.3, "buffer": 0.0, "max_attempts": 1}, "mode": "disciplined", "sharpe": 0.08628201825552222, "n_trades": 474, "costs_final": true}

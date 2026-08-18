@@ -1,0 +1,69 @@
+{
+  "generated_by": "backtest/fable/stage1_regime_behavior.py (Dex, task-10 stage 1, D-38)",
+  "input": {
+    "stage0_file": "reports/vityayut2_stage0_verify.json",
+    "n_range_wide_days_from_stage0": 155,
+    "n_days_used": 155,
+    "n_days_skipped_no_post06z_bars": 0
+  },
+  "threshold": 2.4,
+  "measures": {
+    "m1_continuation_vs_reversal": {
+      "long": {
+        "t": 0.5655592244121869,
+        "p": 0.5733815753425301,
+        "n": 76,
+        "mean": 4.013657894736899
+      },
+      "short": {
+        "t": -0.6177322890348476,
+        "p": 0.5385512240332669,
+        "n": 79,
+        "mean": -4.8218860759493225
+      },
+      "all_signed": {
+        "t": 0.8400141945799976,
+        "p": 0.4022026526780099,
+        "n": 155,
+        "mean": 4.425593548387102
+      },
+      "note": "post_ret = close(session) - ref(06:00Z); box_dir = sign(ref - box_open, 00-06Z); long/short t-test H0 mean=0 (continuation shows same-sign significant mean)"
+    },
+    "m2_intraday_timing": {
+      "eu_vs_ny_range": {
+        "t": -3.088918422873875,
+        "p": 0.0023838767447902478,
+        "n": 155,
+        "mean_diff": -12.17516129032251
+      },
+      "eu_range_median": 42.63500000000022,
+      "ny_range_median": 51.13500000000022,
+      "note": "paired t-test, EU-window (06-13Z) range vs NY-window (13-20Z) range, same days"
+    },
+    "m3_move_size_vs_spread": {
+      "abs_move_vs_spread": {
+        "t": 11.713095834382672,
+        "p": 4.619272470759407e-23,
+        "n": 155,
+        "mean": 45.106458064516175
+      },
+      "mean_abs_move": 45.106458064516175,
+      "spread": 0.24,
+      "note": "one-sample t-test, |post_ret| vs the $0.24 spread (H0: mean == spread)"
+    },
+    "t_values": {
+      "m1_long": 0.5655592244121869,
+      "m1_short": -0.6177322890348476,
+      "m2_eu_vs_ny": -3.088918422873875,
+      "m3_move_vs_spread": 11.713095834382672
+    },
+    "passes_threshold": {
+      "m1_long": false,
+      "m1_short": false,
+      "m2_eu_vs_ny": true,
+      "m3_move_vs_spread": true
+    },
+    "any_pass": true
+  },
+  "pre_registered_read": "structure exists -> Stage 2 (Rex's call) may proceed"
+}

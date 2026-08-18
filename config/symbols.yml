@@ -1,0 +1,26 @@
+# Per-market watchlist + symbol aliases (MT5 pivot spec §1).
+# T1 verified (Exness Standard, demo): broker symbols carry suffix 'm' — gold is XAUUSDm,
+# not XAUUSD/GOLD. resolve_symbol(name) maps a friendly/canonical name -> the real broker symbol;
+# unknown names pass through unchanged (then symbol_select decides). Add a broker -> retune here,
+# never hardcode a symbol in code.
+forex:
+  watchlist: [EURUSDm, USDJPYm, GBPUSDm]
+  aliases:
+    EURUSD: EURUSDm
+    USDJPY: USDJPYm
+    GBPUSD: GBPUSDm
+
+metals:
+  watchlist: [XAUUSDm]
+  aliases:
+    XAUUSD: XAUUSDm
+    GOLD: XAUUSDm
+    XAU: XAUUSDm
+
+indices:
+  watchlist: [US30m, US500m]
+  aliases:
+    US30: US30m
+    DJ30: US30m
+    US500: US500m
+    SPX500: US500m
